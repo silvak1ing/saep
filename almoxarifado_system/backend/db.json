@@ -1,0 +1,87 @@
+{
+  "usuarios": [
+    {
+      "id": 1,
+      "nome": "Admin Almoxarifado",
+      "email": "admin@almoxarifado.com",
+      "senha": "123456",
+      "role": "admin",
+      "cargo": "Administrador",
+      "numero": "(27) 99999-9999",
+      "cpf": "123.456.789-00",
+      "imagemUrl": "https://i.pinimg.com/736x/fd/3d/68/fd3d68495fec4e772b00e5c8e616c0a1.jpg"
+    },
+    {
+      "id": 2,
+      "nome": "João Silva",
+      "email": "joao@almoxarifado.com",
+      "senha": "123456",
+      "role": "operador",
+      "cargo": "Operador",
+      "numero": "(27) 98888-8888",
+      "cpf": "987.654.321-00",
+      "imagemUrl": "https://i.pinimg.com/736x/da/ba/ac/dabaac36c2b0bc1c56344f437a8ab5a3.jpg"
+    }
+  ],
+  "produtos": [
+    {
+      "id": 1,
+      "nome": "Parafuso M6",
+      "descricao": "Parafuso de aço inoxidável M6",
+      "sku": "PAR-M6-001",
+      "quantidade": 150,
+      "quantidadeMinima": 50,
+      "unidade": "caixa",
+      "dataCriacao": "2025-01-01T10:00:00Z"
+    },
+    {
+      "id": 2,
+      "nome": "Porca M6",
+      "descricao": "Porca de aço inoxidável M6",
+      "sku": "POR-M6-001",
+      "quantidade": 200,
+      "quantidadeMinima": 75,
+      "unidade": "caixa",
+      "dataCriacao": "2025-01-01T10:00:00Z"
+    },
+    {
+      "id": 3,
+      "nome": "Arruela M6",
+      "descricao": "Arruela de aço inoxidável M6",
+      "sku": "ARR-M6-001",
+      "quantidade": 30,
+      "quantidadeMinima": 100,
+      "unidade": "caixa",
+      "dataCriacao": "2025-01-01T10:00:00Z"
+    }
+  ],
+  "movimentacoes": [
+    {
+      "id": 1,
+      "produtoId": 1,
+      "tipo": "entrada",
+      "quantidade": 100,
+      "motivo": "Compra fornecedor",
+      "usuarioId": 1,
+      "dataMovimentacao": "2025-01-15T09:30:00Z"
+    },
+    {
+      "id": 2,
+      "produtoId": 2,
+      "tipo": "saida",
+      "quantidade": 50,
+      "motivo": "Venda cliente",
+      "usuarioId": 2,
+      "dataMovimentacao": "2025-01-16T14:20:00Z"
+    },
+    {
+      "id": 3,
+      "produtoId": 3,
+      "tipo": "entrada",
+      "quantidade": 200,
+      "motivo": "Devolução",
+      "usuarioId": 1,
+      "dataMovimentacao": "2025-01-17T11:00:00Z"
+    }
+  ]
+}
